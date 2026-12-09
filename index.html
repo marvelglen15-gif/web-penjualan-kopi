@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kopi Nusantara Manokwari</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-dark bg-kopi">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="logo.jpg" alt="Logo Kopi Nusantara" width="80" height="80" class="rounded-circle me-2" style="object-fit:cover;">Kopi Nusantara</a>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link text-white" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#tentang">Tentang</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#pesan">Pesan</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#keranjang">Keranjang (<span id="jumlah-keranjang">0</span>)</a></li>
+        <li class="nav-item"><button type="button" id="btn-tema" class="btn btn-sm btn-outline-light ms-2 mt-1">🌙 Gelap</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero text-white text-center">
+    <div class="container">
+      <span class="badge bg-warning text-dark mb-3">Antar khusus Manokwari</span>
+      <h1 class="display-4 fw-bold">Ngopi Santai di Manokwari</h1>
+      <p class="lead">Kopi dan camilan favorit, diantar sampai depan rumah Anda.</p>
+      <a href="#menu" class="btn btn-warning btn-lg">Lihat Menu</a>
+    </div>
+  </header>
+
+  <section id="menu" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Menu Kami</h2>
+      
+      <div class="row justify-content-center g-2 mb-4">
+        <div class="col-md-5">
+          <input type="text" id="cari" class="form-control" placeholder="Cari menu...">
+        </div>
+        <div class="col-md-3">
+          <select id="kategori" class="form-select">
+            <option value="semua">Semua Kategori</option>
+            <option value="kopi">Kopi</option>
+            <option value="non-kopi">Non-Kopi</option>
+            <option value="camilan">Camilan</option>
+          </select>
+        </div>
+      </div>
+      <p id="menu-kosong" class="text-center text-muted d-none">Menu tidak ditemukan.</p>
+      
+      <div class="row g-4" id="daftar-menu">
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="gula-aren.jpg" class="card-img-top" alt="Kopi Susu Gula Aren">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">Best Seller</span>
+              <small class="text-muted">Kopi</small>
+              <h5 class="card-title">Kopi Susu Gula Aren</h5>
+              <p class="card-text">Manis alami gula aren, favorit pelanggan.</p>
+              <p class="harga">Rp 22.000</p>
+              <a href="https://wa.me/6282199525461?text=Halo,%20saya%20mau%20pesan%20Kopi%20Susu%20Gula%20Aren" target="_blank" class="btn btn-kopi">Pesan via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="lattee.jpg" class="card-img-top" alt="Cafe Latte">
+            <div class="card-body">
+              <small class="text-muted">Kopi</small>
+              <h5 class="card-title">Cafe Latte</h5>
+              <p class="card-text">Espresso dengan susu yang lembut.</p>
+              <p class="harga">Rp 25.000</p>
+              <a href="https://wa.me/6282199525461?text=Halo,%20saya%20mau%20pesan%20Cafe%20Latte" target="_blank" class="btn btn-kopi">Pesan via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="americano.png" class="card-img-top" alt="Americano">
+            <div class="card-body">
+              <small class="text-muted">Kopi</small>
+              <h5 class="card-title">Americano</h5>
+              <p class="card-text">Espresso dengan air, ringan dan segar.</p>
+              <p class="harga">Rp 18.000</p>
+              <a href="https://wa.me/6282199525461?text=Halo,%20saya%20mau%20pesan%20Americano" target="_blank" class="btn btn-kopi">Pesan via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="matcha.jpg" class="card-img-top" alt="Matcha Latte">
+            <div class="card-body">
+              <small class="text-muted">Non-Kopi</small>
+              <h5 class="card-title">Matcha Latte</h5>
+              <p class="card-text">Teh hijau dengan susu, tanpa kopi.</p>
+              <p class="harga">Rp 24.000</p>
+              <a href="https://wa.me/6282199525461?text=Halo,%20saya%20mau%20pesan%20Matcha%20Latte" target="_blank" class="btn btn-kopi">Pesan via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="roti.jpeg" class="card-img-top" alt="Roti Bakar Cokelat">
+            <div class="card-body">
+              <small class="text-muted">Camilan</small>
+              <h5 class="card-title">Roti Bakar Cokelat</h5>
+              <p class="card-text">Roti bakar hangat dengan cokelat leleh.</p>
+              <p class="harga">Rp 18.000</p>
+              <a href="https://wa.me/6282199525461?text=Halo,%20saya%20mau%20pesan%20Roti%20Bakar%20Cokelat" target="_blank" class="btn btn-kopi">Pesan via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="kentang.webp" class="card-img-top" alt="Kentang Goreng">
+            <div class="card-body">
+              <small class="text-muted">Camilan</small>
+              <h5 class="card-title">Kentang Goreng</h5>
+              <p class="card-text">Renyah, pas untuk teman ngopi.</p>
+              <p class="harga">Rp 20.000</p>
+              <a href="https://wa.me/6282199525461?text=Halo,%20saya%20mau%20pesan%20Kentang%20Goreng" target="_blank" class="btn btn-kopi">Pesan via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="keranjang" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Keranjang Belanja</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <ul id="isi-keranjang" class="list-group mb-3"></ul>
+          <p class="fs-5 fw-bold">Total: <span id="total-harga">Rp 0</span></p>
+          <button type="button" id="btn-pesan" class="btn btn-kopi">Pesan via WhatsApp</button>
+          <button type="button" id="btn-kosongkan" class="btn btn-outline-danger">Kosongkan Keranjang</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="tentang" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-3">Tentang Kami</h2>
+      <p class="mx-auto" style="max-width: 600px;">
+        Kopi Nusantara adalah kedai kopi di Manokwari. Kami menyajikan kopi dan camilan
+        yang dibuat segar setiap hari, bisa dinikmati di tempat atau diantar ke rumah Anda.
+      </p>
+      <p class="mb-0"><b>Buka setiap hari, 08.00 - 22.00 WIT</b></p>
+    </div>
+  </section>
+
+  <section id="pesan" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Cara Memesan</h2>
+      <div class="row g-4 mb-4">
+        <div class="col-md-4">
+          <h1>1</h1>
+          <p>Pilih menu dan klik tombol <b>Pesan via WhatsApp</b>.</p>
+        </div>
+        <div class="col-md-4">
+          <h1>2</h1>
+          <p>Kirim pesan ke kami dan tulis alamat antar Anda di Manokwari.</p>
+        </div>
+        <div class="col-md-4">
+          <h1>3</h1>
+          <p>Pesanan dibuat dan diantar oleh kurir kami.</p>
+        </div>
+      </div>
+      <div class="alert alert-warning d-inline-block">
+        Pengiriman <b>hanya untuk wilayah Manokwari</b>. Gratis ongkir untuk pembelian minimal Rp 50.000.
+      </div>
+      <div>
+        <a href="https://wa.me/6282199525461" target="_blank" class="btn btn-kopi btn-lg">Chat WhatsApp Sekarang</a>
+      </div>
+    </div>
+  </section>
+
+    <footer class="bg-kopi text-white py-5">
+      <div class="container">
+        <div class="row g-4">
+    
+          <div class="col-md-4">
+            <h5>Kopi Nusantara</h5>
+            <p>Kedai kopi di Manokwari. Kopi dan camilan segar, bisa dinikmati di tempat atau diantar ke rumah Anda.</p>
+          </div>
+    
+          <div class="col-md-4">
+            <h5>Jam Buka</h5>
+            <p class="mb-1">Setiap hari</p>
+            <p>08.00 - 22.00 WIT</p>
+            <h5>Alamat</h5>
+            <p>Teknik Unipa, Manokwari, Papua Barat</p>
+          </div>
+    
+          <div class="col-md-4">
+            <h5>Hubungi Kami</h5>
+            <ul class="list-unstyled">
+              <li><a href="https://wa.me/6282199525461" target="_blank" class="link-light text-decoration-none">WhatsApp:
+                  0821-9952-5461</a></li>
+              <li><a href="https://www.instagram.com/" target="_blank" class="link-light text-decoration-none">Instagram:
+                  @kopinusantara</a></li>
+            </ul>
+          </div>
+    
+        </div>
+    
+        <hr class="border-light">
+        <p class="text-center mb-0"><small>&copy; 2026 Kopi Nusantara | Manokwari, Papua Barat</small></p>
+      </div>
+    </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

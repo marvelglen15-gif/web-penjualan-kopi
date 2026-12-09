@@ -1,0 +1,42 @@
+.bg-kopi {
+  background-color: #5c3d2e;
+}
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../hero.jpg");
+  background-color: #8d6e53;
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+}
+
+.card-img-top {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.harga {
+  color: #5c3d2e;
+  font-weight: bold;
+}
+
+.btn-kopi {
+  background-color: #5c3d2e;
+  color: white;
+}
+
+.btn-kopi:hover {
+  background-color: #3e2a1f;
+  color: white;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+[data-bs-theme="dark"] .bg-light {
+  background-color:#212529!important;
+}
+[data-bs-theme="dark"] .alert-warning {
+  color:#212529;
+}
